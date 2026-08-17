@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Lamar Robinson | JavaScript Developer</title>
+  <meta name="description" content="Lamar Robinson — JavaScript developer with experience across front-end development, automation, integrations, and QA engineering.">
+  <meta name="keywords" content="Lamar Robinson, JavaScript Developer, TypeScript Developer, QA Engineer, Test Automation, Playwright">
+  <meta name="author" content="Lamar Robinson">
+
+  <link rel="icon" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <link href="assets/css/style.css" rel="stylesheet">
+</head>
+
+<body>
+
+  <svg style="display:none" aria-hidden="true">
+    <defs>
+      <symbol id="icon-github" viewBox="0 0 24 24">
+        <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+      </symbol>
+      <symbol id="icon-linkedin" viewBox="0 0 24 24">
+        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+        <rect x="2" y="9" width="4" height="12"></rect>
+        <circle cx="4" cy="4" r="2"></circle>
+      </symbol>
+      <symbol id="icon-mail" viewBox="0 0 24 24">
+        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+        <polyline points="22 6 12 13 2 6"></polyline>
+      </symbol>
+      <symbol id="icon-file" viewBox="0 0 24 24">
+        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+        <polyline points="14 2 14 8 20 8"></polyline>
+        <line x1="16" y1="13" x2="8" y2="13"></line>
+        <line x1="16" y1="17" x2="8" y2="17"></line>
+      </symbol>
+      <symbol id="icon-menu" viewBox="0 0 24 24">
+        <line x1="3" y1="12" x2="21" y2="12"></line>
+        <line x1="3" y1="6" x2="21" y2="6"></line>
+        <line x1="3" y1="18" x2="21" y2="18"></line>
+      </symbol>
+      <symbol id="icon-close" viewBox="0 0 24 24">
+        <line x1="18" y1="6" x2="6" y2="18"></line>
+        <line x1="6" y1="6" x2="18" y2="18"></line>
+      </symbol>
+      <symbol id="icon-arrow-up" viewBox="0 0 24 24">
+        <line x1="12" y1="19" x2="12" y2="5"></line>
+        <polyline points="5 12 12 5 19 12"></polyline>
+      </symbol>
+      <symbol id="icon-sun" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="5"></circle>
+        <line x1="12" y1="1" x2="12" y2="3"></line>
+        <line x1="12" y1="21" x2="12" y2="23"></line>
+        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+        <line x1="1" y1="12" x2="3" y2="12"></line>
+        <line x1="21" y1="12" x2="23" y2="12"></line>
+        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+      </symbol>
+      <symbol id="icon-moon" viewBox="0 0 24 24">
+        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+      </symbol>
+    </defs>
+  </svg>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="header">
+    <div class="container header-inner">
+      <a href="#top" class="logo">Lamar Robinson</a>
+
+      <nav class="nav" id="nav">
+        <ul>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" id="theme-toggle" class="icon-btn" aria-label="Toggle dark mode">
+          <svg class="icon icon-sun-mark"><use href="#icon-sun"></use></svg>
+          <svg class="icon icon-moon-mark"><use href="#icon-moon"></use></svg>
+        </button>
+        <a href="assets/pdf/resume.pdf" target="_blank" rel="noopener" class="btn btn-outline btn-small resume-link">
+          <svg class="icon"><use href="#icon-file"></use></svg>
+          <span>Resume</span>
+        </a>
+        <button type="button" id="nav-toggle" class="icon-btn nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav">
+          <svg class="icon icon-menu-mark"><use href="#icon-menu"></use></svg>
+          <svg class="icon icon-close-mark"><use href="#icon-close"></use></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section id="top" class="hero">
+      <div class="container hero-inner">
+        <p class="eyebrow">Hi, I'm</p>
+        <h1>Lamar Robinson</h1>
+        <p class="hero-role">JavaScript Developer</p>
+        <p class="hero-sub">
+          I build and maintain reliable software across the front end, internal automation, and QA
+          engineering &mdash; currently focused on automated test coverage that
+          keeps fast-moving products reliable.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View Work</a>
+          <a href="#contact" class="btn btn-outline">Get in Touch</a>
+        </div>
+        <div class="hero-social">
+          <a href="https://www.github.com/lrobinson823" target="_blank" rel="noopener" aria-label="GitHub">
+            <svg class="icon"><use href="#icon-github"></use></svg>
+          </a>
+          <a href="https://www.linkedin.com/in/lamar-robinson-0823/" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg class="icon"><use href="#icon-linkedin"></use></svg>
+          </a>
+          <a href="mailto:info@lamar-robinson.dev" aria-label="Email">
+            <svg class="icon"><use href="#icon-mail"></use></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title"><span class="section-number">01.</span> About</h2>
+
+        <div class="about-text">
+          <p>
+            I'm a JavaScript developer with hands-on experience across front-end web
+            development, automation, integrations, and QA testing. I've built everything from
+            SEO-optimized websites to backend integrations and internal tools that run entire
+            workflows.
+          </p>
+          <p>
+            These days I focus on automated test coverage &mdash; building and maintaining a
+            Playwright test suite that combines end-to-end UI flows with API-level test-state
+            seeding that keeps fast-moving products reliable.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title"><span class="section-number">02.</span> Skills</h2>
+
+        <div class="skills-grid">
+          <div class="skill-group">
+            <h3>Languages &amp; Frameworks</h3>
+            <ul class="tag-list">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>CSS Frameworks</li>
+              <li>JavaScript</li>
+              <li>TypeScript</li>
+              <li>Node.js</li>
+              <li>Express</li>
+              <li>React</li>
+            </ul>
+          </div>
+
+          <div class="skill-group">
+            <h3>Testing &amp; QA</h3>
+            <ul class="tag-list">
+              <li>Playwright</li>
+              <li>End-to-End Testing</li>
+              <li>API Test Design</li>
+              <li>Postman</li>
+              <li>Flaky-Test Diagnosis</li>
+            </ul>
+          </div>
+
+          <div class="skill-group">
+            <h3>Automation &amp; Integrations</h3>
+            <ul class="tag-list">
+              <li>REST API Integrations</li>
+              <li>Workflow Automation</li>
+              <li>Internal Tooling</li>
+              <li>SOP Documentation</li>
+            </ul>
+          </div>
+
+          <div class="skill-group">
+            <h3>Front-End &amp; Platforms</h3>
+            <ul class="tag-list">
+              <li>Responsive Web Design</li>
+              <li>SEO</li>
+              <li>Git / GitHub</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="section">
+      <div class="container">
+        <h2 class="section-title"><span class="section-number">03.</span> Experience</h2>
+
+        <ol class="timeline">
+          <li class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <h3>PushPress</h3>
+                <span class="timeline-dates">Apr 2019 &ndash; Present &middot; Remote</span>
+              </div>
+
+              <ol class="sub-roles">
+                <li class="sub-role">
+                  <div class="sub-role-header">
+                    <h4>QA Engineer | TypeScript Developer</h4>
+                    <span class="sub-role-dates">Jul 2025 &ndash; Present</span>
+                  </div>
+                  <ul>
+                    <li>Built and maintain an automated Playwright test suite for the core SaaS
+                      platform, combining end-to-end UI flows with API-level test-state seeding to
+                      improve execution speed and reliability.</li>
+                    <li>Diagnosed and resolved recurring test flakiness, improving trust in
+                      automated test results while reducing manual re-verification effort and
+                      overall suite execution time.</li>
+                  </ul>
+                </li>
+
+                <li class="sub-role">
+                  <div class="sub-role-header">
+                    <h4>Product Operations Manager | JavaScript Developer</h4>
+                    <span class="sub-role-dates">Mar 2024 &ndash; Jul 2025</span>
+                  </div>
+                  <ul>
+                    <li>Designed and built independent automation scripts, third-party API
+                      integrations, and internal web applications to streamline cross-departmental
+                      workflows and reduce manual operational overhead.</li>
+                    <li>Authored SOP documentation and process workflows to standardize automation
+                      usage across the team.</li>
+                    <li>Identified areas of need and delivered stopgap solutions independently and
+                      in partnership with leadership.</li>
+                  </ul>
+                </li>
+
+                <li class="sub-role">
+                  <div class="sub-role-header">
+                    <h4>Lead Implementation Specialist | Front-End Web Developer</h4>
+                    <span class="sub-role-dates">Jun 2022 &ndash; Mar 2024</span>
+                  </div>
+                  <ul>
+                    <li>Led the implementation team while serving as the go-to technical expert on
+                      the websites product.</li>
+                    <li>Improved internal website templates through design and SEO enhancements,
+                      and integrated third-party tools to expand platform capabilities.</li>
+                  </ul>
+                </li>
+
+                <li class="sub-role">
+                  <div class="sub-role-header">
+                    <h4>Implementation Specialist | Front-End Web Developer</h4>
+                    <span class="sub-role-dates">Apr 2019 &ndash; Jun 2022</span>
+                  </div>
+                  <ul>
+                    <li>Built and customized websites for individual clients, applying strong
+                      front-end development fundamentals.</li>
+                    <li>Addressed client-specific needs through iterative website updates.</li>
+                  </ul>
+                </li>
+              </ol>
+            </div>
+          </li>
+
+          <li class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <h3>Front-End Web Developer &middot; Tatum Games, LLC</h3>
+                <span class="timeline-dates">Nov 2018 &ndash; Jan 2019 &middot; Remote (Internship)</span>
+              </div>
+              <ul>
+                <li>Contributed to the front-end development of the company's brand website,
+                  gaining early hands-on experience with production web development.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <h3>Cybersecurity Systems Administrator &middot; Sharp Business Systems of Southern California</h3>
+                <span class="timeline-dates">Sep 2017 &ndash; Aug 2018 &middot; Inglewood, CA</span>
+              </div>
+              <ul>
+                <li>Provided remote and on-site technical support for clients, resolving tickets
+                  and configuring client IT infrastructure.</li>
+                <li>Implemented business software solutions and led client training sessions to
+                  drive adoption and effective usage.</li>
+                <li>Applied cybersecurity best practices to safeguard client systems and support
+                  long-term client success.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <h3>Front-End Web Developer &middot; Codify Academy</h3>
+                <span class="timeline-dates">Nov 2016 &ndash; Jan 2017 &middot; San Francisco, CA</span>
+              </div>
+              <ul>
+                <li>Completed an intensive front-end web development program, gaining hands-on
+                  mastery of HTML, CSS, and JavaScript through project-based coursework.</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+
+        <div class="education">
+          <h3>Education</h3>
+          <div class="education-item">
+            <h4>Associate's Degree, Interdisciplinary Studies: Science &amp; Mathematics</h4>
+            <span class="timeline-dates">Fullerton College, Fullerton, CA &middot; 2013 &ndash; 2016</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title"><span class="section-number">04.</span> Projects</h2>
+
+        <div class="projects-grid">
+          <article class="project-card">
+            <h3>Automated E2E + API Test Suite</h3>
+            <dl class="case-study">
+              <dt>Problem</dt>
+              <dd>Manual QA couldn't keep pace with a fast-moving SaaS platform, and existing
+                automated tests were flaky enough that failures were routinely ignored or
+                re-run rather than trusted.</dd>
+              <dt>Approach</dt>
+              <dd>Built a Playwright test suite combining full end-to-end UI flows with
+                API-level test-state seeding, then diagnosed root causes of recurring flakiness
+                instead of masking it with retries.</dd>
+              <dt>Outcome</dt>
+              <dd>Faster, more reliable test runs and restored trust in automated results &mdash;
+                cutting manual re-verification effort.</dd>
+            </dl>
+            <ul class="tag-list tag-list-compact">
+              <li>TypeScript</li>
+              <li>Playwright</li>
+            </ul>
+          </article>
+
+          <article class="project-card">
+            <h3>Cross-Departmental Automation &amp; Integrations</h3>
+            <dl class="case-study">
+              <dt>Problem</dt>
+              <dd>Cross-departmental workflows relied on manual, repetitive work that didn't
+                scale as the company grew.</dd>
+              <dt>Approach</dt>
+              <dd>Designed and built automation scripts, third-party API integrations, and
+                internal web applications, then documented SOPs so the team could adopt them
+                independently.</dd>
+              <dt>Outcome</dt>
+              <dd>Reduced manual operational overhead and standardized how automation was used
+                across teams.</dd>
+            </dl>
+            <ul class="tag-list tag-list-compact">
+              <li>JavaScript</li>
+              <li>REST APIs</li>
+            </ul>
+          </article>
+
+          <article class="project-card">
+            <h3>Website Platform &amp; SEO Tooling</h3>
+            <dl class="case-study">
+              <dt>Problem</dt>
+              <dd>Internal website templates needed stronger design and SEO fundamentals, and
+                the platform needed broader third-party capabilities.</dd>
+              <dt>Approach</dt>
+              <dd>Led the implementation team as the technical expert on the websites product,
+                improving templates and integrating third-party tools.</dd>
+              <dt>Outcome</dt>
+              <dd>Expanded platform capabilities and raised the baseline quality of every site
+                built on the templates.</dd>
+            </dl>
+            <ul class="tag-list tag-list-compact">
+              <li>HTML/CSS/JS</li>
+              <li>SEO</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="container">
+        <h2 class="section-title"><span class="section-number">05.</span> Contact</h2>
+        <p class="section-intro">
+          I'm always open to hearing about interesting projects and opportunities. The fastest
+          ways to reach me are below, or use the form to send a message directly.
+        </p>
+
+        <div class="contact-links">
+          <a href="mailto:info@lamar-robinson.dev" class="contact-link">
+            <svg class="icon"><use href="#icon-mail"></use></svg>
+            info@lamar-robinson.dev
+          </a>
+          <a href="https://www.linkedin.com/in/lamar-robinson-0823/" target="_blank" rel="noopener" class="contact-link">
+            <svg class="icon"><use href="#icon-linkedin"></use></svg>
+            LinkedIn
+          </a>
+          <a href="https://www.github.com/lrobinson823" target="_blank" rel="noopener" class="contact-link">
+            <svg class="icon"><use href="#icon-github"></use></svg>
+            GitHub
+          </a>
+        </div>
+
+        <form class="contact-form" method="post" action="https://formspree.io/f/xwkajkrb">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" name="name" id="name" required minlength="2">
+            </div>
+            <div class="form-group">
+              <label for="email">Your Email</label>
+              <input type="email" name="email" id="email" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" name="subject" id="subject" required minlength="4">
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea name="message" id="message" rows="6" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Lamar Robinson</p>
+      <div class="footer-social">
+        <a href="https://www.github.com/lrobinson823" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg class="icon"><use href="#icon-github"></use></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/lamar-robinson-0823/" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg class="icon"><use href="#icon-linkedin"></use></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" id="back-to-top" class="back-to-top" aria-label="Back to top">
+    <svg class="icon"><use href="#icon-arrow-up"></use></svg>
+  </button>
+
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>
