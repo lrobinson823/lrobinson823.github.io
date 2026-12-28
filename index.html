@@ -346,66 +346,110 @@
       <div class="container">
         <h2 class="section-title"><span class="section-number">04.</span> Projects</h2>
 
-        <div class="projects-grid">
-          <article class="project-card">
-            <h3>Automated E2E + API Test Suite</h3>
-            <dl class="case-study">
-              <dt>Problem</dt>
-              <dd>Manual QA couldn't keep pace with a fast-moving SaaS platform, and existing
-                automated tests were flaky enough that failures were routinely ignored or
-                re-run rather than trusted.</dd>
-              <dt>Approach</dt>
-              <dd>Built a Playwright test suite combining full end-to-end UI flows with
-                API-level test-state seeding, then diagnosed root causes of recurring flakiness
-                instead of masking it with retries.</dd>
-              <dt>Outcome</dt>
-              <dd>Faster, more reliable test runs and restored trust in automated results &mdash;
-                cutting manual re-verification effort.</dd>
-            </dl>
-            <ul class="tag-list tag-list-compact">
-              <li>TypeScript</li>
-              <li>Playwright</li>
-            </ul>
-          </article>
+        <div class="project-group">
+          <div class="project-group-header">
+            <h3>Personal Projects</h3>
+            <p>Built independently and live to try.</p>
+          </div>
 
-          <article class="project-card">
-            <h3>Cross-Departmental Automation &amp; Integrations</h3>
-            <dl class="case-study">
-              <dt>Problem</dt>
-              <dd>Cross-departmental workflows relied on manual, repetitive work that didn't
-                scale as the company grew.</dd>
-              <dt>Approach</dt>
-              <dd>Designed and built automation scripts, third-party API integrations, and
-                internal web applications, then documented SOPs so the team could adopt them
-                independently.</dd>
-              <dt>Outcome</dt>
-              <dd>Reduced manual operational overhead and standardized how automation was used
-                across teams.</dd>
-            </dl>
-            <ul class="tag-list tag-list-compact">
-              <li>JavaScript</li>
-              <li>REST APIs</li>
-            </ul>
+          <article class="project-card project-featured">
+            <a class="project-shot" href="https://parksafe-nyc.up.railway.app/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+              <img src="assets/img/parksafe-nyc.webp" alt="" width="1280" height="800" loading="lazy">
+            </a>
+            <div>
+              <h4>ParkSafe NYC</h4>
+              <dl class="case-study">
+                <dt>Problem</dt>
+                <dd>Parking in New York means decoding street signs and planning around street
+                  sweeping, often while circling the block.</dd>
+                <dt>Approach</dt>
+                <dd>Built a full-stack TypeScript app that reads the city's 440,000 official
+                  parking signs from NYC Open Data and color-codes each curb by what its signs say.</dd>
+                <dt>Outcome</dt>
+                <dd>Drivers can plan before they leave: check the rules for their whole stay, find
+                  parking windows near a destination, and spot curbs where a car can stay for
+                  almost a week between sweepings.</dd>
+              </dl>
+              <ul class="tag-list tag-list-compact">
+                <li>TypeScript</li>
+                <li>React Native (Expo)</li>
+                <li>Express</li>
+                <li>PostgreSQL</li>
+                <li>Prisma</li>
+                <li>MapLibre</li>
+              </ul>
+              <a class="btn btn-outline btn-small project-link" href="https://parksafe-nyc.up.railway.app/" target="_blank" rel="noopener" aria-label="View live app: ParkSafe NYC">View Live App</a>
+            </div>
           </article>
+        </div>
 
-          <article class="project-card">
-            <h3>Website Platform &amp; SEO Tooling</h3>
-            <dl class="case-study">
-              <dt>Problem</dt>
-              <dd>Internal website templates needed stronger design and SEO fundamentals, and
-                the platform needed broader third-party capabilities.</dd>
-              <dt>Approach</dt>
-              <dd>Led the implementation team as the technical expert on the websites product,
-                improving templates and integrating third-party tools.</dd>
-              <dt>Outcome</dt>
-              <dd>Expanded platform capabilities and raised the baseline quality of every site
-                built on the templates.</dd>
-            </dl>
-            <ul class="tag-list tag-list-compact">
-              <li>HTML/CSS/JS</li>
-              <li>SEO</li>
-            </ul>
-          </article>
+        <div class="project-group">
+          <div class="project-group-header">
+            <h3>Professional Work</h3>
+            <p>Real projects I worked on at PushPress.</p>
+          </div>
+
+          <div class="projects-grid">
+            <article class="project-card">
+              <h4>Automated E2E + API Test Suite</h4>
+              <dl class="case-study">
+                <dt>Problem</dt>
+                <dd>Manual QA couldn't keep pace with a fast-moving SaaS platform, and existing
+                  automated tests were flaky enough that failures were routinely ignored or
+                  re-run rather than trusted.</dd>
+                <dt>Approach</dt>
+                <dd>Built a Playwright test suite combining full end-to-end UI flows with
+                  API-level test-state seeding, then diagnosed root causes of recurring flakiness
+                  instead of masking it with retries.</dd>
+                <dt>Outcome</dt>
+                <dd>Faster, more reliable test runs and restored trust in automated results &mdash;
+                  cutting manual re-verification effort.</dd>
+              </dl>
+              <ul class="tag-list tag-list-compact">
+                <li>TypeScript</li>
+                <li>Playwright</li>
+              </ul>
+            </article>
+
+            <article class="project-card">
+              <h4>Cross-Departmental Automation &amp; Integrations</h4>
+              <dl class="case-study">
+                <dt>Problem</dt>
+                <dd>Cross-departmental workflows relied on manual, repetitive work that didn't
+                  scale as the company grew.</dd>
+                <dt>Approach</dt>
+                <dd>Designed and built automation scripts, third-party API integrations, and
+                  internal web applications, then documented SOPs so the team could adopt them
+                  independently.</dd>
+                <dt>Outcome</dt>
+                <dd>Reduced manual operational overhead and standardized how automation was used
+                  across teams.</dd>
+              </dl>
+              <ul class="tag-list tag-list-compact">
+                <li>JavaScript</li>
+                <li>REST APIs</li>
+              </ul>
+            </article>
+
+            <article class="project-card">
+              <h4>Website Platform &amp; SEO Tooling</h4>
+              <dl class="case-study">
+                <dt>Problem</dt>
+                <dd>Internal website templates needed stronger design and SEO fundamentals, and
+                  the platform needed broader third-party capabilities.</dd>
+                <dt>Approach</dt>
+                <dd>Led the implementation team as the technical expert on the websites product,
+                  improving templates and integrating third-party tools.</dd>
+                <dt>Outcome</dt>
+                <dd>Expanded platform capabilities and raised the baseline quality of every site
+                  built on the templates.</dd>
+              </dl>
+              <ul class="tag-list tag-list-compact">
+                <li>HTML/CSS/JS</li>
+                <li>SEO</li>
+              </ul>
+            </article>
+          </div>
         </div>
       </div>
     </section>
