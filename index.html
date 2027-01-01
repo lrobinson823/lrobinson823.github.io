@@ -378,7 +378,10 @@
                 <li>Prisma</li>
                 <li>MapLibre</li>
               </ul>
-              <a class="btn btn-outline btn-small project-link" href="https://parksafe-nyc.up.railway.app/" target="_blank" rel="noopener" aria-label="View live app: ParkSafe NYC">View Live App</a>
+              <div class="project-links">
+                <a class="btn btn-outline btn-small" href="https://parksafe-nyc.up.railway.app/" target="_blank" rel="noopener" aria-label="View Live App: ParkSafe NYC">View Live App</a>
+                <a class="btn btn-outline btn-small" href="https://github.com/lrobinson823/parksafe-nyc" target="_blank" rel="noopener" aria-label="View Code: ParkSafe NYC">View Code</a>
+              </div>
             </div>
           </article>
         </div>
@@ -386,8 +389,92 @@
         <div class="project-group">
           <div class="project-group-header">
             <h3>Professional Work</h3>
-            <p>Real projects I worked on at PushPress.</p>
+            <p>Projects I built at work. All demos are replicas, not the original apps.</p>
           </div>
+
+          <article class="project-card project-block">
+            <h4>Internal Applications</h4>
+            <p class="project-note">Each replica is my own rebuild, made to show how the original works using
+              made-up data.</p>
+
+            <div class="project-featured">
+              <figure class="project-figure">
+                <a class="project-shot" href="https://launchpad-client-portal.up.railway.app/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                  <img src="assets/img/launchpad.webp" alt="" width="1200" height="630" loading="lazy">
+                </a>
+                <figcaption>Launchpad, my replica of the Onboarding Portal</figcaption>
+              </figure>
+              <div>
+                <h5>Onboarding Portal</h5>
+                <dl class="case-study">
+                  <dt>Problem</dt>
+                  <dd>New clients filled out separate intake forms for each product, and staff had to
+                    update onboarding progress by hand.</dd>
+                  <dt>Approach</dt>
+                  <dd>Built one portal for every product a client buys, with dynamic forms, client
+                    messaging, a staff dashboard, and live status sync with HubSpot and Linear.</dd>
+                  <dt>Outcome</dt>
+                  <dd>Clients follow their progress in one place, and finished forms start the website
+                    build and CRM setup automatically.</dd>
+                </dl>
+                <ul class="tag-list tag-list-compact">
+                  <li>React</li>
+                  <li>TypeScript</li>
+                  <li>Express</li>
+                  <li>PostgreSQL</li>
+                  <li>Prisma</li>
+                </ul>
+                <div class="project-links">
+                  <a class="btn btn-outline btn-small" href="https://launchpad-client-portal.up.railway.app/" target="_blank" rel="noopener" aria-label="View Replica Demo: Launchpad, a recreation of the Onboarding Portal">View Replica Demo</a>
+                  <a class="btn btn-outline btn-small" href="https://github.com/lrobinson823/launchpad-portal" target="_blank" rel="noopener" aria-label="View Replica Code: Launchpad, a recreation of the Onboarding Portal">View Replica Code</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-subgrid">
+              <div>
+                <h5>Website Implementation Portal</h5>
+                <dl class="case-study">
+                  <dt>Problem</dt>
+                  <dd>Building and launching client websites relied on a collection of separate automation
+                    scripts, each triggered on its own.</dd>
+                  <dt>Approach</dt>
+                  <dd>Built one platform for the whole website lifecycle: AI-assisted client checks,
+                    automated Webflow builds, third-party tool setup, and domain connection.</dd>
+                  <dt>Outcome</dt>
+                  <dd>Staff run new builds, redesigns, and cancellations from one place, with run history
+                    and failures visible for every client.</dd>
+                </dl>
+                <ul class="tag-list tag-list-compact">
+                  <li>React</li>
+                  <li>TypeScript</li>
+                  <li>Express</li>
+                  <li>PostgreSQL</li>
+                  <li>Prisma</li>
+                </ul>
+              </div>
+
+              <div>
+                <h5>QA Engine</h5>
+                <dl class="case-study">
+                  <dt>Problem</dt>
+                  <dd>An AI agent was editing live client websites, and its mistakes needed to be caught
+                    before they reached human review.</dd>
+                  <dt>Approach</dt>
+                  <dd>Built an AI-powered review system that checks every edit and full build, then passes
+                    it or sends it to a person with screenshots as evidence.</dd>
+                  <dt>Outcome</dt>
+                  <dd>Flagged builds wait for staff approval before going live, and the system never
+                    changes client sites itself.</dd>
+                </dl>
+                <ul class="tag-list tag-list-compact">
+                  <li>AI Evaluation</li>
+                  <li>Linear API</li>
+                  <li>Automated Testing</li>
+                </ul>
+              </div>
+            </div>
+          </article>
 
           <div class="projects-grid">
             <article class="project-card">
@@ -398,9 +485,9 @@
                   automated tests were flaky enough that failures were routinely ignored or
                   re-run rather than trusted.</dd>
                 <dt>Approach</dt>
-                <dd>Built a Playwright test suite combining full end-to-end UI flows with
-                  API-level test-state seeding, then diagnosed root causes of recurring flakiness
-                  instead of masking it with retries.</dd>
+                <dd>Built Playwright suites covering CRM automations, member profiles, and recurring
+                  class scheduling, with API-level test-state seeding. Used Datadog to trace flaky and
+                  slow tests to their root causes.</dd>
                 <dt>Outcome</dt>
                 <dd>Faster, more reliable test runs and restored trust in automated results &mdash;
                   cutting manual re-verification effort.</dd>
@@ -408,6 +495,7 @@
               <ul class="tag-list tag-list-compact">
                 <li>TypeScript</li>
                 <li>Playwright</li>
+                <li>Datadog</li>
               </ul>
             </article>
 
@@ -415,19 +503,19 @@
               <h4>Cross-Departmental Automation &amp; Integrations</h4>
               <dl class="case-study">
                 <dt>Problem</dt>
-                <dd>Cross-departmental workflows relied on manual, repetitive work that didn't
-                  scale as the company grew.</dd>
+                <dd>Teams copied client requests, form submissions, and status updates between systems
+                  by hand, which didn't scale as the company grew.</dd>
                 <dt>Approach</dt>
-                <dd>Designed and built automation scripts, third-party API integrations, and
-                  internal web applications, then documented SOPs so the team could adopt them
-                  independently.</dd>
+                <dd>Built a two-way sync between BugHerd and Linear, plus webhooks that turn HubSpot
+                  form submissions into complete Linear issues, then documented SOPs for the team.</dd>
                 <dt>Outcome</dt>
-                <dd>Reduced manual operational overhead and standardized how automation was used
-                  across teams.</dd>
+                <dd>Reduced manual work and kept status, assignees, and client comments in step across
+                  both tools.</dd>
               </dl>
               <ul class="tag-list tag-list-compact">
                 <li>JavaScript</li>
                 <li>REST APIs</li>
+                <li>Webhooks</li>
               </ul>
             </article>
 
@@ -435,18 +523,20 @@
               <h4>Website Platform &amp; SEO Tooling</h4>
               <dl class="case-study">
                 <dt>Problem</dt>
-                <dd>Internal website templates needed stronger design and SEO fundamentals, and
-                  the platform needed broader third-party capabilities.</dd>
+                <dd>Internal website templates needed stronger design and SEO, and there was no
+                  measurable way to show how client sites performed against competitors.</dd>
                 <dt>Approach</dt>
-                <dd>Led the implementation team as the technical expert on the websites product,
-                  improving templates and integrating third-party tools.</dd>
+                <dd>Improved templates and integrated third-party tools while leading the implementation
+                  team, then built a system that tracks search rankings, local visibility, and page speed
+                  over time.</dd>
                 <dt>Outcome</dt>
-                <dd>Expanded platform capabilities and raised the baseline quality of every site
-                  built on the templates.</dd>
+                <dd>Raised the baseline quality of sites built on the templates and backed up quality
+                  claims with real search and performance data.</dd>
               </dl>
               <ul class="tag-list tag-list-compact">
                 <li>HTML/CSS/JS</li>
                 <li>SEO</li>
+                <li>PageSpeed Insights API</li>
               </ul>
             </article>
           </div>

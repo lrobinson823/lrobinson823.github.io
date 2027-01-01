@@ -611,13 +611,56 @@ ol {
   border-radius: 8px;
 }
 
-.project-link {
+.project-block + .projects-grid {
+  margin-top: 1.75rem;
+}
+
+.project-card.project-block > h4 {
+  margin-bottom: 0.4rem;
+}
+
+.project-note {
+  margin-bottom: 1.75rem;
+  color: var(--text-muted);
+  font-size: 0.92rem;
+}
+
+.project-block h5 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 0.9rem;
+}
+
+.project-figure {
+  margin: 0;
+}
+
+.project-figure figcaption {
+  margin-top: 0.6rem;
+  color: var(--text-muted);
+  font-size: 0.82rem;
+  text-align: center;
+}
+
+.project-subgrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--border);
+}
+
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
   margin-top: 1.5rem;
 }
 
 .projects-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
   gap: 1.75rem;
 }
 
@@ -850,6 +893,11 @@ ol {
 }
 
 @media (max-width: 480px) {
+  .timeline-dates,
+  .sub-role-dates {
+    white-space: normal;
+  }
+
   .hero-actions {
     flex-direction: column;
     align-items: flex-start;
